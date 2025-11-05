@@ -1,0 +1,16 @@
+Arquivo .gitignore Padrão para projetos .NET
+
+Pastas de Compilação (Obrigatório ignorar)
+
+[Oo]bj/
+[Bb]in/
+
+Configurações de Usuário e Cache do VS
+
+.vs/
+*.user
+*.suo
+
+Arquivos de Log
+
+*.log
